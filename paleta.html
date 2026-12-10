@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleta · Brecaos Color Studio</title>
+    <link rel="icon" href="img/Brecaos_Color_Studio.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/paleta.css">
+</head>
+<body id="top">
+
+<main id="main">
+
+    <!-- Encabezado con animación al hacer scroll -->
+    <section class="hero" id="hero">
+        <div class="hero-stage">
+            <a class="back-link" href="index.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" /></svg>
+                Todas las paletas
+            </a>
+            <p class="eyebrow" id="eyebrow"></p>
+            <h1 id="hero-title"></h1>
+
+            <div class="hero-moving-art">
+                <div class="hero-artwork" id="hero-art"></div>
+            </div>
+
+            <div class="hero-reveal story-copy">
+                <p class="section-number">01 / ESENCIA</p>
+                <p class="lead" id="lead"></p>
+                <p id="body-text"></p>
+                <div class="swatch-row" id="swatch-row" aria-label="Muestras de color"></div>
+            </div>
+
+            <p class="scroll-note">DESLIZA PARA EXPLORAR <span></span></p>
+            <div class="scroll-progress" aria-hidden="true"><span></span></div>
+        </div>
+    </section>
+
+    <!-- En qué se puede usar -->
+    <section class="uses page-shell">
+        <div class="uses-heading">
+            <p class="section-number">02 / POSIBILIDADES</p>
+            <h2>En qué se<br>puede usar</h2>
+        </div>
+        <div class="uses-grid" id="uses-grid"></div>
+    </section>
+
+    <!-- Los colores -->
+    <section class="colors-section page-shell">
+        <div class="section-heading-row">
+            <div>
+                <p class="section-number">03 / SISTEMA CROMÁTICO</p>
+                <h2>Los colores</h2>
+            </div>
+            <p id="colors-intro"></p>
+        </div>
+        <div class="color-grid" id="color-grid"></div>
+    </section>
+
+    <!-- Referencias visuales -->
+    <section class="references page-shell">
+        <div class="section-heading-row">
+            <div>
+                <p class="section-number">04 / EN CONTEXTO</p>
+                <h2>Referencias<br>visuales</h2>
+            </div>
+            <p id="references-intro"></p>
+        </div>
+        <div class="references-grid" id="references-grid"></div>
+    </section>
+
+</main>
+
+<footer>
+    <div>
+        <div class="wave-mark compact" aria-hidden="true"><span></span><span></span><span></span></div>
+        <strong>BRECAOS<br>COLOR STUDIO</strong>
+    </div>
+    <p id="footer-label"></p>
+    <a href="#top">Volver arriba ↑</a>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/palettes.js"></script>
+<script src="js/paletteDetails.js"></script>
+<script src="js/color-utils.js"></script>
+<script src="js/paleta.js"></script>
+</body>
+</html>
